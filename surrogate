@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Thin CLI wrapper: predict TASS on a new geometry.
+#
+#   ./surrogate mygeo.vtk 1.2 70
+#   ./surrogate mygeo.vtk 1.2 70 --out mygeo_predicted.vtk
+#   ./surrogate mygeo.vtk 1.2 70 --checkpoint results/best_model.pt
+#
+set -euo pipefail
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+python3 src/predict.py "$@"

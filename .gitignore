@@ -1,0 +1,20 @@
+# Ignore everything by default
+*
+
+# Track only these
+!.gitignore
+!README.md
+!Readme_gokul.md
+!Makefile
+!requirements.txt
+!surrogate
+!run_*.slurm
+!src/
+!src/**
+
+# ...but never these, even inside src/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+*.swp
